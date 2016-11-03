@@ -10,6 +10,6 @@ Adding code to masonCLI should look like this:
 
 ```
 elif command == 'yourapp':
-apps.yourapp()
+    apps.yourapp()
 ```
 DO NOT place your app code under the `else` statement in masonCLI.py. This *WILL* break masonCLI.
